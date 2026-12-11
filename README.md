@@ -3,6 +3,7 @@
 
 <p align="center">
   <a href="https://my-portfolio-3iv7.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/sivaram-marpu-b49a54349"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:sivarammarpu@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
@@ -14,7 +15,7 @@
 - ☁️ AWS Certified Cloud Practitioner · OCI Data Science Professional
 - 💼 Former Cloud & IT Intern at SmartBridge (AWS)
 - 🔭 Building LLM apps with RAG, agentic workflows and computer vision
-- 📫 Reach me at **sivarammarpu@gmail.com**
+- 📫 Reach me at **sivarammarpu@gmail.com** · [LinkedIn](https://linkedin.com/in/sivaram-marpu-b49a54349)
 
 ---
 
